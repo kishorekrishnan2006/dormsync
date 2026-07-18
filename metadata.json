@@ -1,0 +1,5 @@
+{
+  "name": "DormSync",
+  "description": "An AI-augmented, real-time web platform for digital hostel management, integrating group-based room booking, service automation, secure outing approvals, and technician analytics, all powered by intelligent dashboards and modern UI/UX.",
+  "requestFramePermissions": []
+}
